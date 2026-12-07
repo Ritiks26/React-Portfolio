@@ -1,9 +1,8 @@
-import laptopImage1 from "../assets/pics/mockups/laptop-1.jpg";
-import laptopImage2 from "../assets/pics/mockups/laptop-2.jpg";
-import laptopImage3 from "../assets/pics/mockups/laptop-3.jpg";
-import laptopImage4 from "../assets/pics/mockups/laptop-4.png";
-import mobile1 from "../assets/pics/mockups/mobile-1.jpg";
-import mobile2 from "../assets/pics/mockups/mobile-2.jpg";
+import inkspirePng from "../assets/pics/mockups/inkspire.png";
+import trueKindPng from "../assets/pics/mockups/kindtrue.png";
+import trinityPng from "../assets/pics/mockups/trinity.png";
+import RSNBPng from "../assets/pics/mockups/RSNB.png";
+import taskyPng from "../assets/pics/mockups/tasky.png";
 
 export const menus = [
   {
@@ -20,39 +19,39 @@ export const projectDetail = [
   {
     website: "TRINITY - COLLEGE, COLLEGE WEBSITE",
     projectLink: "https://trinity-sandy.vercel.app/",
-    Image: laptopImage1,
+    Image: trinityPng,
     content: "College Platform",
   },
   {
     website: "TRUEKIND - SHOES, E-COMMERCE WEBSITE",
     projectLink: "https://kindtrue.vercel.app/",
-    Image: laptopImage4,
+    Image: trueKindPng,
     content: "Online Platform",
   },
   {
     website: "INKSPIRE STUDIO - DESIGNING AGENCY STUDIO",
     projectLink: "https://the-inkspire-studio.vercel.app/",
-    Image: laptopImage2,
+    Image: inkspirePng,
     isFreeLance: "AWWWARDS TYPE",
     content: "Creative Studio",
   },
   {
     website: "RSNB, E - COMMERCE WEBSITE",
     projectLink: "https://react-project-three-olive-69.vercel.app/",
-    Image: laptopImage3,
+    Image: RSNBPng,
     content: "Online Platform",
   },
   {
     website: "INTELLIQUIZ, MOBILE QUIZ APP",
     projectLink: "https://intelli-quiz-pi.vercel.app/",
-    Image: mobile1,
+    Image: inkspirePng,
 
     content: "Quiz Application",
   },
   {
-    website: "TASK TRACKRR, TASK MANAGEMENT MOBILE APP",
-    projectLink: "https://react-todo-six-black.vercel.app/",
-    Image: mobile2,
+    website: "TASKY, TASK MANAGEMENT MOBILE APP",
+    projectLink: "https://taskyapp-delta.vercel.app/",
+    Image: taskyPng,
 
     content: "Task Manager",
   },

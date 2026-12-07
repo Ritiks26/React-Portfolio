@@ -29,6 +29,30 @@
   overflow: hidden;
   cursor: pointer;
 
+  background: rgb(181, 249, 139);
+  background: linear-gradient(
+    90deg,
+    rgb(157, 249, 139) 0%,
+    rgb(236, 244, 144) 100%
+  );
+  background: -moz-linear-gradient(
+    90deg,
+    rgb(157, 249, 139) 0%,
+    rgb(236, 244, 144) 100%
+  );
+  background: -webkit-linear-gradient(
+    90deg,
+    rgb(157, 249, 139) 0%,
+    rgb(236, 244, 144) 100%
+  );
+
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
   .svg-stroke {
     position: absolute;
     top: 50%;
@@ -38,16 +62,19 @@
     width: 100%;
   }
 
-  img,
+  img {
+    height: 50%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    will-change: transform;
+  }
+
   svg {
     height: 100%;
     width: 100%;
     object-fit: cover;
     will-change: transform;
     z-index: 5;
-  }
-
-  svg {
     rotate: 180deg;
   }
 
@@ -134,5 +161,11 @@
 .project-card:nth-child(5) {
   .svg-stroke-1 svg path {
     stroke: var(--card-6-stroke);
+  }
+}
+
+.project-card-6 {
+  img {
+    height: 80%;
   }
 }

@@ -3,7 +3,6 @@ import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { SplitText } from "gsap/SplitText";
 import { projectDetail } from "../constant/index.jsx";
-import { useRef } from "react";
 import "./WorkProject.css";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
@@ -115,8 +114,8 @@ export function WorkProject() {
     <>
       <div className="projects-grid">
         {projectDetail.map((project, i) => (
-          <div key={i} className="project-card">
-            <div className="projects-child">
+          <div key={i} className={`project-card project-card-${i + 1}`}>
+            <div className={`projects-child project-child-${i + 1}`}>
               <img src={project.Image} alt="" />
               <div className="project-content">
                 <h1>{project.content}</h1>
