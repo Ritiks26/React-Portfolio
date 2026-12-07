@@ -3,6 +3,7 @@ import trueKindPng from "../assets/pics/mockups/kindtrue.png";
 import trinityPng from "../assets/pics/mockups/trinity.png";
 import RSNBPng from "../assets/pics/mockups/RSNB.png";
 import taskyPng from "../assets/pics/mockups/tasky.png";
+import intelliquizPng from "../assets/pics/mockups/intelliquiz.png";
 
 export const menus = [
   {
@@ -44,7 +45,7 @@ export const projectDetail = [
   {
     website: "INTELLIQUIZ, MOBILE QUIZ APP",
     projectLink: "https://intelli-quiz-pi.vercel.app/",
-    Image: inkspirePng,
+    Image: intelliquizPng,
 
     content: "Quiz Application",
   },
